@@ -11,7 +11,7 @@ Por [GlobalAIze](https://www.globalaize.com). Datos 100 % sintéticos. Corre sin
 [![offline bench](https://github.com/mauroemartinez/llm-cost-quality-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/mauroemartinez/llm-cost-quality-bench/actions/workflows/ci.yml)
 [![Licencia: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
-![El benchmark en 38 segundos: un prompt grande contra un diseño modular con controles, en tres proveedores, costo contra calidad](docs/img/film-es.gif)
+![El benchmark en 38 segundos: un prompt grande contra un diseño modular con controles, en tres proveedores, costo contra calidad](docs/img/film-es-v2.gif)
 
 ## El problema
 

@@ -11,7 +11,7 @@ By [GlobalAIze](https://www.globalaize.com). 100 % synthetic data. Runs with no 
 [![offline bench](https://github.com/mauroemartinez/llm-cost-quality-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/mauroemartinez/llm-cost-quality-bench/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
-![The benchmark in 38 seconds: one big prompt against a modular design with guards, on three providers, cost against quality](docs/img/film-en.gif)
+![The benchmark in 38 seconds: one big prompt against a modular design with guards, on three providers, cost against quality](docs/img/film-en-v2.gif)
 
 ## The problem
 
