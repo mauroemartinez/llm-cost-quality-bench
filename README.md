@@ -83,7 +83,7 @@ Every number this repository produces comes from **synthetic data**. Nothing her
 
 Simulated runs (the mock provider, no model behind it) still run in CI on every push and publish their report as an artifact; those charts only show the shape of the output, not how any model performs.
 
-In our own production work we used this same procedure before a model change: we replayed 262 real negotiation turns in a sandbox without sending anything, judged them against the current model with rules plus a judge, and reviewed the disagreements by hand. The cheaper configuration, reached by optimising how the models are used, cost 87 % less per call at the same quality (about 95 % agreement with the current model on manual review), a 96 % saving when projected to that month's volume. Those numbers come from that documented measurement, not from this repository; everything here is synthetic.
+In our own production work we used this same procedure before a model change: we replayed 262 real negotiation turns in a sandbox without sending anything, judged them against the current model with rules plus a judge, and reviewed the disagreements by hand. The cheaper configuration, reached by optimising how the models are used, cost 87 % less per call at the same quality (about 95 % agreement with the current model on manual review). Once in production, AI cost per negotiation turn fell 95 %. Those numbers come from that documented measurement, not from this repository; everything here is synthetic.
 
 ## Stack
 
