@@ -83,7 +83,7 @@ Todo número que produce este repositorio sale de **datos sintéticos**. Nada de
 
 Las corridas simuladas (el proveedor mock, sin ningún modelo detrás) siguen corriendo en la integración continua en cada push y publican su informe como artefacto; esos gráficos solo muestran la forma de la salida, no el rendimiento de ningún modelo.
 
-En nuestro propio trabajo de producción usamos este mismo procedimiento antes de un cambio de modelo: repetimos 262 turnos reales de negociación en un sandbox sin enviar nada, los juzgamos contra el modelo actual con reglas más un juez y revisamos a mano los desacuerdos. La configuración más barata, lograda optimizando el uso de los modelos, costó 87 % menos por llamada con la misma calidad (alrededor de 95 % de coincidencia con el modelo actual en la revisión manual), un ahorro de 96 % proyectado al volumen de ese mes. Esos números salen de esa medición documentada, no de este repositorio; acá todo es sintético.
+En nuestro propio trabajo de producción usamos este mismo procedimiento antes de un cambio de modelo: repetimos 262 turnos reales de negociación en un sandbox sin enviar nada, los juzgamos contra el modelo actual con reglas más un juez y revisamos a mano los desacuerdos. La configuración más barata, lograda optimizando el uso de los modelos, costó 87 % menos por llamada con la misma calidad (alrededor de 95 % de coincidencia con el modelo actual en la revisión manual). Ya en producción, el costo de IA por turno de negociación bajó 95 %. Esos números salen de esa medición documentada, no de este repositorio; acá todo es sintético.
 
 ## Stack
 
